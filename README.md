@@ -38,9 +38,9 @@ Cleaning data: Gene symbols renamed to Gene Names and Gene Names set as index.
 
 
 ## Conclusion: 
-• On-Target BCL11A Repression: All three editing modalities (CBE, DBE, and Cas9) produced consistent downward shifts in BCL11A expression confirming expected enhancer disruption.
-• β-Globin Locus Remodeling: Dual Base Editing (DBE) induced the strongest downward shift in adult HBB, consistent with Locus Control Region (LCR) competition during fetal hemoglobin reactivation.
-• Donor Batch Effects & Multiple Testing: Incorporating donor offsets into the linear design matrix revealed substantial inter-individual baseline variation—most notably in Donor 3 (HBB FDR = 0.0015, HBD FDR = 0.0003). 
+- On-Target BCL11A Repression: All three editing modalities (CBE, DBE, and Cas9) produced consistent downward shifts in BCL11A expression confirming expected enhancer disruption.
+- β-Globin Locus Remodeling: Dual Base Editing (DBE) induced the strongest downward shift in adult HBB, consistent with Locus Control Region (LCR) competition during fetal hemoglobin reactivation.
+- Donor Batch Effects & Multiple Testing: Incorporating donor offsets into the linear design matrix revealed substantial inter-individual baseline variation—most notably in Donor 3 (HBB FDR = 0.0015, HBD FDR = 0.0003). 
 While conservative Benjamini–Hochberg correction across ~15,000 genes and n=3 donors placed single-gene BCL11A/HBB shifts above FDR = 0.05, 
 Cas9 uniquely triggered a significant off-pathway decrease in HBS1L (FDR = 0.039), highlighting the cleaner transcriptional profile of base editing.
 
