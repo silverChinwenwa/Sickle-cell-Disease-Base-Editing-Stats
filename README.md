@@ -34,7 +34,7 @@ Cleaning data: Gene symbols renamed to Gene Names and Gene Names set as index.
 
 ## Results:
 
-<img width="748" height="297" alt="Screenshot 2026-12-24 104226" src="https://github.com/user-attachments/assets/d0cf19b5-e6c6-4e97-b9cc-83daf84c9b91" />
+<img width="750" height="277" alt="Screenshot 2026-12-24 104817" src="https://github.com/user-attachments/assets/7168830e-dc25-4244-8b90-ce68d06f63dc" />
 
 
 ## Conclusion: 
